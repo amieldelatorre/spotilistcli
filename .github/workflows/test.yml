@@ -45,7 +45,7 @@ jobs:
             libxfixes3 \
             libxrandr2 \
             libxtst6 \
-            libasound2 \
+            libasound2t64 \
             libminizip1 \
             libxkbfile1
 
